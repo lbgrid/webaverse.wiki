@@ -1,1 +1,5 @@
-- 
+- Prevent avatar from dropping through floor on re-entry or teleport
+- Preserve avatar appearance and attachments on re-entry teleport
+- Fix Login/Registration
+- New Interface Design/theming
+- Documentation Updates
